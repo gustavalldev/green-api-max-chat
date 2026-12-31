@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope Variable", Arial, sans-serif;
+  --color-brand: #0871e7;
+  --color-deep: #0063d8;
+  --color-ink: #122037;
+  --color-muted: #607087;
+  --color-surface: #f2f5f9;
+  --color-line: #e4eaf2;
+}
+
+@layer base {
+  body { @apply bg-white font-sans font-medium text-ink antialiased; }
+  button, summary { @apply cursor-pointer select-none; -webkit-tap-highlight-color: transparent; }
+  button { @apply transition-[background-color,color,transform] duration-150 active:scale-[.975] disabled:cursor-default; }
+  button:focus-visible, summary:focus-visible, a:focus-visible { @apply outline-2 outline-offset-2 outline-deep; }
+  ::placeholder { color: #8190a4; }
+  summary::-webkit-details-marker { display: none; }
+}
+
+@layer components {
+  .space-wall {
+    isolation: isolate;
+    position: relative;
+    background: linear-gradient(128deg, #a4d5ff, #9fbaff 95%);
+  }
+  .space-wall::before, .space-wall::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+  }
+  .space-wall::before {
+    background: radial-gradient(ellipse at 2% 102%, #9aebdf, transparent 70%),
+                radial-gradient(ellipse at 100% 100%, #badffa, transparent 58%);
+  }
+  .space-wall::after { background: url('/space.svg') repeat; opacity: .46; }
+  section.space-wall::after { opacity: .21; }
+  section.space-wall::before {
+    background: linear-gradient(120deg, #c0e7ffa8, #e1edffa6),
+                radial-gradient(ellipse at 0% 100%, #91ebdb, transparent 72%);
+  }
+  .login-panel {
+    background: linear-gradient(165deg, #ffffffed, #f8fcffff 70%);
+    border: 1px solid #ffffffb3;
+    box-shadow: 0 16px 70px #31568121, 0 1px 5px #1551830f;
+  }
+  .link { @apply font-bold text-deep hover:underline; }
+  .icon { @apply inline-grid size-10 shrink-0 place-items-center rounded-full text-muted hover:bg-surface hover:text-ink; }
+  .primary, .secondary {
+    @apply flex min-h-12 w-full items-center justify-center gap-2 rounded-[15px] px-4 text-[15px] font-extrabold disabled:opacity-65;
+  }
+  .primary { @apply bg-brand text-white enabled:hover:bg-deep; }
+  .secondary { @apply bg-[#e6f1ff] text-deep enabled:hover:bg-[#d9eaff]; }
+  .field { @apply block text-sm font-bold; }
+  .field input {
+    @apply h-12 w-full rounded-[14px] border border-[#d6dfea] bg-white px-3.5 text-base font-medium outline-none transition-shadow focus:border-brand focus:ring-[3px] focus:ring-brand/10;
+  }
+  .field > input, .field > div { @apply mt-1.5; }
+  .error { @apply text-sm font-semibold text-red-700; }
+  .modal { @apply m-auto w-[min(400px,92vw)] rounded-[24px] bg-white p-6 text-ink shadow-xl; }
+  .modal::backdrop { background-color: #12203756; }
+  .chat-row { @apply flex w-full items-center gap-3 rounded-[16px] px-3 py-3 text-left hover:bg-surface; }
+  .chat-row.selected { @apply bg-[#e5f1ff]; }
+  .bubble {
+    @apply relative max-w-[91%] self-start rounded-[19px] bg-white px-[15px] py-2.5 text-[16px] leading-[23px] whitespace-pre-wrap md:max-w-[76%];
+    box-shadow: 0 1px 2px #174c7c14;
+    overflow-wrap: anywhere;
+  }
+  .bubble.end { @apply rounded-bl-[5px]; }
+  .bubble.mine { @apply self-end rounded-bl-[19px] bg-brand text-white; }
+  .bubble.mine.end { @apply rounded-br-[5px]; }
+
+  /* Reserve the time on the last line, including on narrow screens. */
+  .message-text::after { content: "\00a0"; padding-right: 34px; }
+  .mine .message-text::after { padding-right: 55px; }
+  .meta { @apply absolute right-3 bottom-[9px] inline-flex items-center gap-1 text-[11px] leading-[17px] font-semibold text-muted; }
+  .mark { @apply flex shrink-0 text-brand; }
+  .mark.failed, .mark.unknown { @apply text-red-600; }
+  .mine .meta, .mine .mark { @apply text-blue-100; }
+  .mine .mark.read { @apply text-white; }
+  .mine .mark.failed, .mine .mark.unknown { @apply rounded-full bg-white text-red-600; }
+  .composer { padding-bottom: max(env(safe-area-inset-bottom), 20px); }
+  @media (max-width: 767px) {
+    .bubble { @apply px-3.5 text-[15px] leading-[22px]; }
+    .composer { padding-bottom: max(env(safe-area-inset-bottom), 12px); }
+    .space-wall::after { background-size: 292px auto; }
+  }
+  @media (max-height: 715px) {
+    .mascot { height: 80px; }
+    .login-panel { padding-block: 20px; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .modal[open], .login-panel { animation: enter .24s ease-out; }
+  }
+  @keyframes enter { from { opacity: .3; transform: translateY(6px); } }
+}

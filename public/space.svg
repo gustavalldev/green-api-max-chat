@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 328" width="360" height="328" fill="none" stroke="#2689df" stroke-width="1.38" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <path id="star" d="M0-9 3-3 10-2 5 2 6 9 0 6-6 9-5 2-10-2-3-3Z"/>
+    <path id="spark" d="M0-7Q.9-1 5 0Q.9 1 0 7Q-.9 1-5 0Q-.9-1 0-7Z"/>
+    <g id="planet">
+      <path d="M-21 1a21 21 0 0 1 42 0m-41 5a21 21 0 0 0 40 0"/>
+      <path d="M-20-6C-54-4-48 8 0 8S54-4 20-6M-21-3C-53 4 54 4 21-3M-14-10Q-6-5 5-9T18-10m-29 24q9 3 19-1"/>
+    </g>
+    <g id="comet">
+      <path d="M0-11Q17-10 25-8T55 4L37 1l4 4Q13-.5 3 10A11 11 0 1 1 0-11Z"/>
+      <circle r="7"/><path d="M-4-1q1-3 4-3m16 0 10 1M-8-16q13-5 28 0M19 6l12 2"/>
+    </g>
+    <g id="ship">
+      <path d="M-9 14C-16-2-8-19 0-27Q16-9 9 14Zm2-31h14M-10 3h20M-11 0q-10 7-6 21l8-8m20-13q10 7 6 21l-8-8M-5 18q-1 7 5 14 6-9 5-14M0 19v4"/>
+      <circle cy="-7" r="4.4"/>
+    </g>
+    <g id="moon">
+      <path d="M6-17a18 18 0 1 0 11 28A18 18 0 0 1 6-17Z"/>
+      <circle cx="-10" cy="4" r="2"/><circle cx="-5" cy="12" r="1.5"/>
+      <use href="#spark" x="11" y="-3"/>
+    </g>
+    <g id="satellite">
+      <path d="M-9-10H9V12H-9zM-9-3h-21V9h21m18-12h21V9H9M-6-14q6-10 12 0ZM0-23v4M-23-3V9m7-12V9M16-3V9m7-12V9M0 12v4M-6 16H6"/>
+      <circle cy="1" r="4"/>
+    </g>
+    <g id="chat">
+      <path d="M-15 17l3-10a16 16 0 1 1 6 6Z"/>
+      <path d="M-8 1Q0 10 8 1m-13-6v1m10-1v1"/>
+    </g>
+  </defs>
+  <use href="#planet" transform="translate(47 39) rotate(-23) scale(.86)"/>
+  <use href="#star" transform="translate(95 54) rotate(18) scale(.85)"/>
+  <use href="#comet" transform="translate(122 40) rotate(-36) scale(.85)"/>
+  <use href="#spark" x="95" y="14"/>
+  <use href="#moon" transform="translate(195 31) rotate(-15)"/>
+  <use href="#ship" transform="translate(258 41) rotate(43)"/>
+  <use href="#star" transform="translate(325 23) rotate(-16)"/>
+  <use href="#spark" x="227" y="53"/>
+  <use href="#spark" x="287" y="63"/>
+  <use href="#satellite" transform="translate(324 91) rotate(29)"/>
+  <use href="#chat" transform="translate(165 83) rotate(15) scale(.94)"/>
+  <use href="#star" transform="translate(209 93) rotate(-24)"/>
+  <use href="#comet" transform="translate(234 116) rotate(-21)"/>
+  <use href="#ship" transform="translate(41 105) rotate(-34)"/>
+  <use href="#spark" x="8" y="67"/>
+  <use href="#spark" x="121" y="94"/>
+  <path d="m79 87 18 11-2 20 24 11 15-6m-65-47-5-14"/>
+  <circle cx="76" cy="84" r="4"/><circle cx="97" cy="100" r="2.6"/><circle cx="95" cy="117" r="3.5"/><circle cx="119" cy="129" r="2.7"/><circle cx="137" cy="122" r="3.5"/>
+  <use href="#planet" transform="translate(181 151) rotate(24) scale(.82)"/>
+  <use href="#star" transform="translate(24 164) rotate(17)"/>
+  <use href="#moon" transform="translate(81 166) rotate(32) scale(.84)"/>
+  <use href="#spark" x="119" y="168"/>
+  <use href="#ship" transform="translate(253 179) rotate(25) scale(.86)"/>
+  <use href="#star" transform="translate(296 163) rotate(24) scale(.65)"/>
+  <use href="#chat" transform="translate(325 142) rotate(-18)"/>
+  <use href="#spark" x="343" y="183"/>
+  <use href="#comet" transform="translate(300 211) rotate(-15) scale(.9)"/>
+  <use href="#star" transform="translate(192 216) rotate(10)"/>
+  <use href="#spark" x="216" y="189"/>
+  <use href="#satellite" transform="translate(128 209) rotate(-27) scale(.85)"/>
+  <use href="#chat" transform="translate(73 226) rotate(-12)"/>
+  <use href="#comet" transform="translate(18 233) rotate(-56) scale(.75)"/>
+  <use href="#planet" transform="translate(44 284) rotate(-33)"/>
+  <use href="#spark" x="110" y="270"/>
+  <use href="#ship" transform="translate(156 279) rotate(-24)"/>
+  <use href="#moon" transform="translate(234 259) rotate(-27)"/>
+  <use href="#star" transform="translate(282 293) rotate(18)"/>
+  <use href="#spark" x="269" y="242"/>
+  <use href="#spark" x="95" y="306"/>
+  <use href="#star" transform="translate(203 302) rotate(-20) scale(.8)"/>
+  <path d="m298 257 20 7 11 27 19 14m-34-69 27 12"/>
+  <circle cx="295" cy="256" r="3.6"/><circle cx="318" cy="264" r="2.8"/><circle cx="329" cy="291" r="4"/><circle cx="348" cy="305" r="2.6"/>
+  <path stroke-width="3.3" stroke-dasharray=".1 100" d="M8 16h1M143 55h1M234 11h1M311 54h1M80 143h1M17 128h1M177 117h1M246 89h1M221 148h1M286 129h1M350 46h1M58 199h1M169 196h1M104 240h1M207 260h1M272 224h1M297 315h1M76 320h1M16 308h1M131 311h1M240 309h1M346 270h1"/>
+</svg>
